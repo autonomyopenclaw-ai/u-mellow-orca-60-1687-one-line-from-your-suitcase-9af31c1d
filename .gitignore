@@ -1,0 +1,4 @@
+local-output/
+/output/
+__pycache__/
+*.pyc
